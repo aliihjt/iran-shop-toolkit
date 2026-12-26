@@ -2,6 +2,8 @@
 
 Free WooCommerce tools for Iranian online shops, especially clothing stores.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 - **Size guide**: make a size chart once, link it to product categories, and a "Size guide" button opens it in a pop-up on every product page in those categories.
 - **Order by message**: Telegram, Instagram and WhatsApp buttons on the product page. They open a chat with your shop with the product name, the chosen size or color, the price and the link already written (or copied, where the app can't fill it in).
 - **Persian digits**: prices and dates show as ۱۲۳ instead of 123.
